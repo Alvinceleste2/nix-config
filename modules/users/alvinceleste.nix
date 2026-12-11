@@ -40,6 +40,7 @@
           self.modules.homeManager.sops
 
           self.modules.homeManager.nixvim
+          self.modules.homeManager.claude-code
 
           self.modules.homeManager.git
           self.modules.homeManager.zsh

@@ -1,10 +1,15 @@
+{ self, ... }:
 {
   flake.modules.nixos.packages =
     { pkgs, ... }:
     {
+
+      imports = [
+        self.modules.nixos.neovim
+      ];
+
       environment.systemPackages = with pkgs; [
         vim
-        neovim
         git
         curl
         htop
@@ -15,10 +20,6 @@
         fastfetch
         just
       ];
-
-      environment.sessionVariables = {
-        EDITOR = "nvim";
-      };
 
       nix.settings.experimental-features = [
         "nix-command"

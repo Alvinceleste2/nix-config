@@ -25,8 +25,6 @@
         opencode
 
         nodejs_26
-
-        claude-code
       ];
     };
 }
