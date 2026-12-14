@@ -1,7 +1,5 @@
 { self, ... }:
 {
-  flake.modules.nixos.kitty = { };
-
   flake.modules.homeManager.kitty =
     { pkgs, ... }:
     {

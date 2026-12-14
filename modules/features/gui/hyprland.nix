@@ -81,6 +81,7 @@
         hyprpaper
         apps
         # rbw
+        claude-code
       ];
 
       home.packages = with pkgs; [

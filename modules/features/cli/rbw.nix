@@ -1,8 +1,5 @@
 { ... }:
 {
-
-  flake.modules.nixos.rbw = { };
-
   flake.modules.homeManager.rbw = { pkgs, ... }: {
     home.packages = with pkgs; [
       rofi-rbw
