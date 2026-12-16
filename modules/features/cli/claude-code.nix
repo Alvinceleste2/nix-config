@@ -10,7 +10,11 @@
       settings = {
         theme = "dark";
         cleanupPeriodDays = 30;
+        editorMode = "vim";
+
         alwaysThinkingEnabled = true;
+
+        effortLevel = "high";
 
         memory.text = ''
           # Principios Generales
