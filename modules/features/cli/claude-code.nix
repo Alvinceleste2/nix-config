@@ -5,6 +5,8 @@
       enable = true;
       package = pkgs.unstable.claude-code;
 
+      # mutableSettings = true;
+
       settings = {
         theme = "dark";
         cleanupPeriodDays = 30;
